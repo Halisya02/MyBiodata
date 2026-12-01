@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Halisya personal portfolio">
+<title>Music &amp; Movies | Halisya</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="inner">
+<!-- anchor for back to top -->
+<div id="home"></div>
+
+<!-- navigation menu -->
+<nav><a href="index.html">Home</a><a href="about.html">About</a><a href="education.html">Education</a><a href="experience.html">Experience</a><a href="family.html">Family</a><a href="media.html" class="on">Music &amp; Movies</a><a href="gallery.html">Gallery</a></nav>
+<main>
+<section id="music">
+  <h2>Music</h2>
+  <div class="glass">
+    <p>Favourite genres: <b>Pop</b>, <b>Indie</b>, <b>Ballad</b>.</p>
+    <ul><li>Song 1 &ndash; (fill in)</li><li>Song 2 &ndash; (fill in)</li><li>Song 3 &ndash; (fill in)</li></ul>
+    <p>Put your file at <code>audio/song.mp3</code>:</p>
+    <audio id="player" controls><source src="audio/song.mp3" type="audio/mpeg">Your browser does not support audio.</audio>
+    <div class="eq" id="eq"><span></span><span></span><span></span><span></span><span></span></div>
+    
+  </div>
+</section>
+
+<section id="movie">
+  <h2>Movies</h2>
+  <div class="glass wrap">
+  <table>
+    <caption>Favourite Movies</caption>
+    <thead><tr><th>Title</th><th>Genre</th><th>Rating</th></tr></thead>
+    <tbody>
+      <tr><td>(movie 1)</td><td>Comedy</td><td class="rate">&#9733;&#9733;&#9733;&#9733;&#9733;</td></tr>
+      <tr><td>(movie 2)</td><td>Drama</td><td class="rate">&#9733;&#9733;&#9733;&#9733;&#9734;</td></tr>
+      <tr><td>(movie 3)</td><td>Animation</td><td class="rate">&#9733;&#9733;&#9733;&#9733;&#9733;</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="media">
+    <div class="glass"><h3>Local Video</h3>
+      <video controls preload="none"><source src="video/video.mp4" type="video/mp4">Your browser does not support video.</video></div>
+    <div class="glass"><h3>YouTube Video</h3>
+      <!-- Replace the ID with your favourite movie trailer -->
+      <iframe src="https://www.youtube.com/embed/jNQXAC9IVRw" title="YouTube video" allowfullscreen loading="lazy"></iframe></div>
+  </div>
+</section>
+</main>
+<!-- footer -->
+<footer>
+<p>Site map: <a href="index.html">Home</a> &bull; <a href="about.html">About</a> &bull; <a href="education.html">Education</a> &bull; <a href="experience.html">Experience</a> &bull; <a href="family.html">Family</a> &bull; <a href="media.html">Music &amp; Movies</a> &bull; <a href="gallery.html">Gallery</a></p>
+<p><a href="#home">&uarr; Back to top</a></p>
+<p>&copy; 2026 Halisya &bull; Personal Portfolio</p>
+</footer>
+</body>
+</html>
